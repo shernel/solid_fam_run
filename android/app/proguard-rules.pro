@@ -1,0 +1,1 @@
+-keep class com.example.solid_fam_run.** { *; }
